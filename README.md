@@ -33,7 +33,7 @@ A mobile app prototype designed to support users in understanding and managing t
   - Guided breathing sessions
   - Breathing activity tracking
   - User-friendly interface
-- **[View Interactive Prototype][[LINK_FIG](https://www.figma.com/proto/hEaXRsS8H42NCtD15CcrdV/Hitlab-Project--Group-2-?node-id=43-813&t=ABFaYUafe9Km7qH6-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=33%3A908)]
+  - [View Interactive Prototype][[LINK_FIG](https://www.figma.com/proto/hEaXRsS8H42NCtD15CcrdV/Hitlab-Project--Group-2-?node-id=43-813&t=ABFaYUafe9Km7qH6-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=33%3A908)]
 
 
 
